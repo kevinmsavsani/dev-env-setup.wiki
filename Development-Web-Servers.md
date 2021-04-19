@@ -9,7 +9,7 @@ Plan:-
 * browsersync
 
 ## Sharing work in progress
-* localtunnel
-* ngrok
-* vercel
-* surge
+* localtunnel - easy setup, ultra-versatile
+* ngrok - easy setup, secure
+* vercel - no firewall hole hosting persists
+* surge - no firewall hole hosting persists
