@@ -11,5 +11,5 @@ Plan:-
 ## Sharing work in progress
 * localtunnel - easy setup, ultra-versatile
 * ngrok - easy setup, secure
-* vercel - no firewall hole hosting persists
-* surge - no firewall hole hosting persists
+* vercel - no firewall hole hosting persists(nodejs project also)
+* surge - no firewall hole hosting persists(only static file)
