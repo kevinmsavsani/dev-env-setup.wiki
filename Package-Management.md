@@ -5,11 +5,15 @@ Plan:-
 
 ## Javascript package managers
 * bower
-* npm
+* npm is the de-facto standard
 * jspm
-*jam
+* jam
 * volo
 
 ## Setup npm
 * install node(LTS version recommended) (it automatically install npm)
 * create package.json
+
+## Package Security
+* npm audit 
+
