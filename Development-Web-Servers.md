@@ -8,4 +8,8 @@ Development Web Server:-
 * webpack server
 * browsersync
 
-
+## sharing work in progress
+* localtunnel
+* ngrok
+* vercel
+* surge
