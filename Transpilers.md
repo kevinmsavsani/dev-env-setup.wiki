@@ -19,3 +19,9 @@ Popular transpilers:-
  > safer refactoring
 
  > Additional non-standard features
+
+# Babel configuration
+
+1. .babelrc - not npm specific, easier to read since isolated
+
+2. package.json - one less file in your project
