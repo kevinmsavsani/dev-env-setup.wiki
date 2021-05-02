@@ -18,3 +18,9 @@ Why use ES6 modules?
 6. snowpack(instant front-end builds)
 > near instant startup, instant refresh on save, build once,cache forever, builtin support for TS,React,CSS,etc, Plugin ecosystem
 
+# Why webpack
+1. much more than JS
+> CSS, Images, Fonts, HTML
+2. Bundle splitting
+3. Hot module reloading
+
