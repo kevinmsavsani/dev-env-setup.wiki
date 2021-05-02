@@ -1,4 +1,7 @@
-Why use ES6 modules?
+# Module formats
+> IIFE, AMD, UMD, CommonJS, ES
+
+# Why use ES6 modules?
 * standardized 
 * statically analyzable
 > Improved autocomplete, intelligent refactoring, fails fast, tree shaking(dead code elimination)
