@@ -24,3 +24,9 @@ Why use ES6 modules?
 2. Bundle splitting
 3. Hot module reloading
 
+# Sourcemaps
+
+ To debug bundled code
+* Maps code back to original source
+* part of our build
+* downloaded if you open developer tools
