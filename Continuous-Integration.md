@@ -17,8 +17,11 @@
 
 Few options are:-
 > Travis, Appveyor, Jenkins, CircleCI, Semaphore, SnapCI
+
 > Travis is hosted server runs on linux
+
 > Jenkins is to host CI Server on your own
+
 > Appveyor is notable for its windows setup
 
 
